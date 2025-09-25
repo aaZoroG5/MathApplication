@@ -62,7 +62,7 @@ public class MathApp {
         int hoursToMinutes = dayToHours * 60;
         System.out.println("There are " + hoursToMinutes + " minutes in 24 days.");
 
-        //bonus: keep the conversion going
+        //bonus:keep the conversion going
         int minutesToSeconds = hoursToMinutes * 60;
         int secondsToMilliseconds = minutesToSeconds * 1000;
         System.out.println("There are " + secondsToMilliseconds + " milliseconds in 24 days.");
